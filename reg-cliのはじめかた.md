@@ -3,10 +3,6 @@
 ```
 npm init -y
 ```
-### voltaを使っている場合は、Nodeバージョンをピン留め
-```
-volta pin node
-```
 ### インストール
 ```
 npm install reg-cli
