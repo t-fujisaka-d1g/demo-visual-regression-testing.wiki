@@ -1,15 +1,18 @@
 # Cypress
-## インストール
+## セットアップ
+### 新しいフォルダを作って、Nodeプロジェクトを作る
 ```
 npm init -y
 ```
+### voltaを使っている場合は、Nodeバージョンをピン留め
 ```
 volta pin node
 ```
+### インストール
 ```
 npm install cypress
 ```
-## 起動
+### 起動
 ```
 npx cypress open
 ```
