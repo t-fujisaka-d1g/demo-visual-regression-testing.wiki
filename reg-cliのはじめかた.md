@@ -11,8 +11,7 @@ npm install reg-cli
 ```
 npx reg-cli <修正後フォルダ>　<修正前フォルダ> <差分画像を出力するフォルダ> -R <レポートを出力するファイル>
 ```
-
-実行例
 ```
+// 例
 reg-cli ./after ./before ./diff -R ./index.html
 ```
